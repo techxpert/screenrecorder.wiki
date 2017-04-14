@@ -1,4 +1,4 @@
-There are many ways that you can record your computer screen, using different software. However, when you have Snagit, you will be able to record the screen, without any problems and in no time. There are different ways that you can record your computer with this software, and it isn’t really hard at all. Here are more information about Snagit and the steps on how you can record your computer screen with Snagit:
+There are many ways that you can record your computer screen, using different software. However, when you have Snagit, you will be able to record the screen, without any problems and in no time. There are different ways that you can record your computer with this software, and it isn’t really hard at all. Here are more information about TechSmith Snagit and the steps on how you can record your computer screen with Snagit:
 
 **What is Snagit?**
 
@@ -7,14 +7,14 @@ The one thing that you need to know, is that you are getting a free version and 
 
 **Features of Snagit**
 
-Depending on the type of version Snagit you have, you will be able to enjoy these features. These features are for the 
+Depending on the type of version TechSmith Snagit you have, you will be able to enjoy these features. These features are for the 
 paid version of Snagit:
 
 The first feature is that you can take snapshots of your computer screen and click and drag the picture anywhere on your screen. Something that normal print screen can’t do.
 
 You can also take a recording of your computer screen, while you are working on it. This is a great feature to use, if you want to explain something, for writing reviews or even for demos. Making this a really great software, if you are making presentations or explaining stuff online a lot. 
 
-With the new version of Snagit, you can create an animation, using your screenshot that you have made. You can also use the mobile version for taking screenshots of your mobile phone and sent it to Snagit editor.
+With the new version of TechSmith Snagit, you can create an animation, using your screenshot that you have made. You can also use the mobile version for taking screenshots of your mobile phone and sent it to Snagit editor.
 
 **Steps on how to record your computer screen, using Snagit**
 
