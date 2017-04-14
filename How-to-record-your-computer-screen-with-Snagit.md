@@ -35,4 +35,4 @@ It might be a great option to practice the recording of the computer screen, bef
 
 There are many different ways that you can record your computer screen, instead of taking a screenshot. The only thing that you might want to know, is that you need to have the right software to be able to record your screen. Snagit is one of the software that is best for this purpose. And, the best part is that Snagit is really easy to use. With these steps, you will be able to record your computer screen, using Snagit, without any difficulty or without encountering any problems.
 
-If you are planning to buy TechSmith Snagit, you better look for coupons and discounts. You can get Snagit promo code at http://www.dpcoupon.com/coupon/techsmith-promo-code-snagit-save-25/
+If you are planning to buy TechSmith Snagit, you better look for coupons and discounts. Visit http://www.dpcoupon.com/coupon/techsmith-promo-code-snagit-save-25/ to get Snagit promo code.
